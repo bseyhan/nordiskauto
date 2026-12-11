@@ -1,572 +1,572 @@
 {
-  "stats": {
-    "electric": 10,
-    "total": 35,
-    "hybrid": 6,
-    "petrol": 4,
-    "diesel": 15
-  },
-  "lastUpdated": "2026-12-10T16:01:23Z",
+  "lastUpdated": "2026-12-11T07:02:38Z",
   "cars": [
     {
+      "filterType": "bensin",
+      "priceFormatted": "119 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/482663321/360012ce-d61d-4b24-8004-395ac9cf1680",
+      "id": "482663321",
+      "fuelType": "Bensin",
+      "year": 2014,
+      "finnUrl": "https://www.finn.no/mobility/item/482663321",
       "mileage": [
         "125 000",
         "125 000 km"
       ],
-      "priceFormatted": "119 900",
       "price": 119900,
-      "fuelType": "Bensin",
-      "id": "482663321",
-      "finnUrl": "https://www.finn.no/mobility/item/482663321",
-      "image": "https://images.finncdn.no/dynamic/default/item/482663321/360012ce-d61d-4b24-8004-395ac9cf1680",
       "brand": "Mercedes-Benz",
-      "filterType": "bensin",
-      "title": "Mercedes-Benz CLA 180",
-      "year": 2014
+      "title": "Mercedes-Benz CLA 180"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "99 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/482555078/af34e5c6-6624-4a3e-9abe-3812a7d4ccc2",
+      "id": "482555078",
+      "fuelType": "Plug-in Bensin",
+      "year": 2015,
+      "finnUrl": "https://www.finn.no/mobility/item/482555078",
       "mileage": [
         "165 000",
         "165 000 km"
       ],
-      "priceFormatted": "99 900",
       "price": 99900,
-      "fuelType": "Plug-in Bensin",
-      "id": "482555078",
-      "finnUrl": "https://www.finn.no/mobility/item/482555078",
-      "image": "https://images.finncdn.no/dynamic/default/item/482555078/af34e5c6-6624-4a3e-9abe-3812a7d4ccc2",
       "brand": "Audi",
-      "filterType": "hybrid",
-      "title": "Audi e-tron",
-      "year": 2015
+      "title": "Audi e-tron"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "49 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/482302535/9129c446-b0d0-47bb-821c-9119d80749af",
+      "id": "482302535",
+      "fuelType": "Diesel",
+      "year": 2009,
+      "finnUrl": "https://www.finn.no/mobility/item/482302535",
       "mileage": [
         "265 500",
         "265 500 km"
       ],
-      "priceFormatted": "49 900",
       "price": 49900,
-      "fuelType": "Diesel",
-      "id": "482302535",
-      "finnUrl": "https://www.finn.no/mobility/item/482302535",
-      "image": "https://images.finncdn.no/dynamic/default/item/482302535/9129c446-b0d0-47bb-821c-9119d80749af",
       "brand": "Volkswagen",
-      "filterType": "diesel",
-      "title": "Volkswagen Tiguan",
-      "year": 2009
+      "title": "Volkswagen Tiguan"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "123 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/482246480/c9b8c7a0-512b-4f5f-b452-3379c6d9b749",
+      "id": "482246480",
+      "fuelType": "Elektrisk",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/482246480",
       "mileage": [
         "85 500",
         "85 500 km"
       ],
-      "priceFormatted": "123 900",
       "price": 123900,
-      "fuelType": "Elektrisk",
-      "id": "482246480",
-      "finnUrl": "https://www.finn.no/mobility/item/482246480",
-      "image": "https://images.finncdn.no/dynamic/default/item/482246480/c9b8c7a0-512b-4f5f-b452-3379c6d9b749",
       "brand": "Volkswagen",
-      "filterType": "el",
-      "title": "Volkswagen e-Golf VII",
-      "year": 2018
+      "title": "Volkswagen e-Golf VII"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "99 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/482128198/635d2db8-d10e-4ea8-ba4a-9d110b2ec1c1",
+      "id": "482128198",
+      "fuelType": "Elektrisk",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/482128198",
       "mileage": [
         "127 155",
         "127 155 km"
       ],
-      "priceFormatted": "99 900",
       "price": 99900,
-      "fuelType": "Elektrisk",
-      "id": "482128198",
-      "finnUrl": "https://www.finn.no/mobility/item/482128198",
-      "image": "https://images.finncdn.no/dynamic/default/item/482128198/635d2db8-d10e-4ea8-ba4a-9d110b2ec1c1",
       "brand": "Volkswagen",
-      "filterType": "el",
-      "title": "Volkswagen e-Golf VII",
-      "year": 2018
+      "title": "Volkswagen e-Golf VII"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "279 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/481697045/5bb5937c-8693-4fb9-a034-5318b6a1886d",
+      "id": "481697045",
+      "fuelType": "Elektrisk",
+      "year": 2021,
+      "finnUrl": "https://www.finn.no/mobility/item/481697045",
       "mileage": [
         "106 700",
         "106 700 km"
       ],
-      "priceFormatted": "279 000",
       "price": 279000,
-      "fuelType": "Elektrisk",
-      "id": "481697045",
-      "finnUrl": "https://www.finn.no/mobility/item/481697045",
-      "image": "https://images.finncdn.no/dynamic/default/item/481697045/5bb5937c-8693-4fb9-a034-5318b6a1886d",
       "brand": "Volkswagen",
-      "filterType": "el",
-      "title": "Volkswagen ID.4 GTX",
-      "year": 2021
+      "title": "Volkswagen ID.4 GTX"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "165 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/481401590/fe587b85-d38e-4b76-9996-17a5f012e934",
+      "id": "481401590",
+      "fuelType": "Hybrid bensin",
+      "year": 2019,
+      "finnUrl": "https://www.finn.no/mobility/item/481401590",
       "mileage": [
         "156 300",
         "156 300 km"
       ],
-      "priceFormatted": "165 000",
       "price": 165000,
-      "fuelType": "Hybrid bensin",
-      "id": "481401590",
-      "finnUrl": "https://www.finn.no/mobility/item/481401590",
-      "image": "https://images.finncdn.no/dynamic/default/item/481401590/fe587b85-d38e-4b76-9996-17a5f012e934",
       "brand": "Toyota",
-      "filterType": "hybrid",
-      "title": "Toyota C-HR",
-      "year": 2019
+      "title": "Toyota C-HR"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "299 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/481277884/17364175-9e80-4af5-8647-ea5fe9469352",
+      "id": "481277884",
+      "fuelType": "Elektrisk",
+      "year": 2023,
+      "finnUrl": "https://www.finn.no/mobility/item/481277884",
       "mileage": [
         "62 300",
         "62 300 km"
       ],
-      "priceFormatted": "299 900",
       "price": 299900,
-      "fuelType": "Elektrisk",
-      "id": "481277884",
-      "finnUrl": "https://www.finn.no/mobility/item/481277884",
-      "image": "https://images.finncdn.no/dynamic/default/item/481277884/17364175-9e80-4af5-8647-ea5fe9469352",
       "brand": "Kia",
-      "filterType": "el",
-      "title": "Kia Niro",
-      "year": 2023
+      "title": "Kia Niro"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "247 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/481130727/bbd01de8-adec-49a9-b70f-c1e85e219335",
+      "id": "481130727",
+      "fuelType": "Elektrisk",
+      "year": 2021,
+      "finnUrl": "https://www.finn.no/mobility/item/481130727",
       "mileage": [
         "117 300",
         "117 300 km"
       ],
-      "priceFormatted": "247 000",
       "price": 247000,
-      "fuelType": "Elektrisk",
-      "id": "481130727",
-      "finnUrl": "https://www.finn.no/mobility/item/481130727",
-      "image": "https://images.finncdn.no/dynamic/default/item/481130727/bbd01de8-adec-49a9-b70f-c1e85e219335",
       "brand": "Tesla",
-      "filterType": "el",
-      "title": "Tesla Model 3",
-      "year": 2021
+      "title": "Tesla Model 3"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "509 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/480338933/0b3d6966-e703-4039-bec3-cb75e6a8d547",
+      "id": "480338933",
+      "fuelType": "Diesel",
+      "year": 2021,
+      "finnUrl": "https://www.finn.no/mobility/item/480338933",
       "mileage": [
         "102 300",
         "102 300 km"
       ],
-      "priceFormatted": "509 000",
       "price": 509000,
-      "fuelType": "Diesel",
-      "id": "480338933",
-      "finnUrl": "https://www.finn.no/mobility/item/480338933",
-      "image": "https://images.finncdn.no/dynamic/default/item/480338933/0b3d6966-e703-4039-bec3-cb75e6a8d547",
       "brand": "Mercedes-Benz",
-      "filterType": "diesel",
-      "title": "Mercedes-Benz Sprinter 316",
-      "year": 2021
+      "title": "Mercedes-Benz Sprinter 316"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "99 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/480333309/eb50d707-9be3-442f-bea7-2056e3717e42",
+      "id": "480333309",
+      "fuelType": "Diesel",
+      "year": 2013,
+      "finnUrl": "https://www.finn.no/mobility/item/480333309",
       "mileage": [
         "225 000",
         "225 000 km"
       ],
-      "priceFormatted": "99 900",
       "price": 99900,
-      "fuelType": "Diesel",
-      "id": "480333309",
-      "finnUrl": "https://www.finn.no/mobility/item/480333309",
-      "image": "https://images.finncdn.no/dynamic/default/item/480333309/eb50d707-9be3-442f-bea7-2056e3717e42",
       "brand": "BMW",
-      "filterType": "diesel",
-      "title": "BMW 520d",
-      "year": 2013
+      "title": "BMW 520d"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "409 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/480286162/71b8bb3f-e1e0-4462-9313-8eca24cef1eb",
+      "id": "480286162",
+      "fuelType": "Diesel",
+      "year": 2024,
+      "finnUrl": "https://www.finn.no/mobility/item/480286162",
       "mileage": [
         "123 400",
         "123 400 km"
       ],
-      "priceFormatted": "409 000",
       "price": 409000,
-      "fuelType": "Diesel",
-      "id": "480286162",
-      "finnUrl": "https://www.finn.no/mobility/item/480286162",
-      "image": "https://images.finncdn.no/dynamic/default/item/480286162/71b8bb3f-e1e0-4462-9313-8eca24cef1eb",
       "brand": "Volkswagen",
-      "filterType": "diesel",
-      "title": "Volkswagen Crafter 35",
-      "year": 2024
+      "title": "Volkswagen Crafter 35"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "175 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/480194056/b93904ea-83ad-476d-8e08-ab55765af21f",
+      "id": "480194056",
+      "fuelType": "Elektrisk",
+      "year": 2020,
+      "finnUrl": "https://www.finn.no/mobility/item/480194056",
       "mileage": [
         "73 400",
         "73 400 km"
       ],
-      "priceFormatted": "175 000",
       "price": 175000,
-      "fuelType": "Elektrisk",
-      "id": "480194056",
-      "finnUrl": "https://www.finn.no/mobility/item/480194056",
-      "image": "https://images.finncdn.no/dynamic/default/item/480194056/b93904ea-83ad-476d-8e08-ab55765af21f",
       "brand": "Nissan",
-      "filterType": "el",
-      "title": "Nissan Leaf",
-      "year": 2020
+      "title": "Nissan Leaf"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "169 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/480127796/645a79a0-4164-465e-87ce-3ffd46be5529",
+      "id": "480127796",
+      "fuelType": "Elektrisk",
+      "year": 2019,
+      "finnUrl": "https://www.finn.no/mobility/item/480127796",
       "mileage": [
         "80 900",
         "80 900 km"
       ],
-      "priceFormatted": "169 000",
       "price": 169000,
-      "fuelType": "Elektrisk",
-      "id": "480127796",
-      "finnUrl": "https://www.finn.no/mobility/item/480127796",
-      "image": "https://images.finncdn.no/dynamic/default/item/480127796/645a79a0-4164-465e-87ce-3ffd46be5529",
       "brand": "Nissan",
-      "filterType": "el",
-      "title": "Nissan Leaf",
-      "year": 2019
+      "title": "Nissan Leaf"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "259 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/479781742/77a6a69e-ff82-44f4-88a6-f70c59ca0f52",
+      "id": "479781742",
+      "fuelType": "Diesel",
+      "year": 2014,
+      "finnUrl": "https://www.finn.no/mobility/item/479781742",
       "mileage": [
         "216 300",
         "216 300 km"
       ],
-      "priceFormatted": "259 000",
       "price": 259000,
-      "fuelType": "Diesel",
-      "id": "479781742",
-      "finnUrl": "https://www.finn.no/mobility/item/479781742",
-      "image": "https://images.finncdn.no/dynamic/default/item/479781742/77a6a69e-ff82-44f4-88a6-f70c59ca0f52",
       "brand": "BMW",
-      "filterType": "diesel",
-      "title": "BMW X5",
-      "year": 2014
+      "title": "BMW X5"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "419 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/479517612/12122c30-8698-433c-8831-773fd4b4469b",
+      "id": "479517612",
+      "fuelType": "Diesel",
+      "year": 2014,
+      "finnUrl": "https://www.finn.no/mobility/item/479517612",
       "mileage": [
         "53 700",
         "53 700 km"
       ],
-      "priceFormatted": "419 000",
       "price": 419000,
-      "fuelType": "Diesel",
-      "id": "479517612",
-      "finnUrl": "https://www.finn.no/mobility/item/479517612",
-      "image": "https://images.finncdn.no/dynamic/default/item/479517612/12122c30-8698-433c-8831-773fd4b4469b",
       "brand": "BMW",
-      "filterType": "diesel",
-      "title": "BMW 530xd",
-      "year": 2014
+      "title": "BMW 530xd"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "119 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/478930887/c21f9b1e-7c6b-4243-b658-7a53b327d3f6",
+      "id": "478930887",
+      "fuelType": "Elektrisk",
+      "year": 2019,
+      "finnUrl": "https://www.finn.no/mobility/item/478930887",
       "mileage": [
         "85 500",
         "85 500 km"
       ],
-      "priceFormatted": "119 900",
       "price": 119900,
-      "fuelType": "Elektrisk",
-      "id": "478930887",
-      "finnUrl": "https://www.finn.no/mobility/item/478930887",
-      "image": "https://images.finncdn.no/dynamic/default/item/478930887/c21f9b1e-7c6b-4243-b658-7a53b327d3f6",
       "brand": "Volkswagen",
-      "filterType": "el",
-      "title": "Volkswagen e-Golf VII",
-      "year": 2019
+      "title": "Volkswagen e-Golf VII"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "195 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/478927638/00a3f458-31d8-4003-8b1a-d679ed4c4906",
+      "id": "478927638",
+      "fuelType": "Diesel",
+      "year": 2011,
+      "finnUrl": "https://www.finn.no/mobility/item/478927638",
       "mileage": [
         "231 500",
         "231 500 km"
       ],
-      "priceFormatted": "195 000",
       "price": 195000,
-      "fuelType": "Diesel",
-      "id": "478927638",
-      "finnUrl": "https://www.finn.no/mobility/item/478927638",
-      "image": "https://images.finncdn.no/dynamic/default/item/478927638/00a3f458-31d8-4003-8b1a-d679ed4c4906",
       "brand": "Porsche",
-      "filterType": "diesel",
-      "title": "Porsche Cayenne",
-      "year": 2011
+      "title": "Porsche Cayenne"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "149 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/478399024/187b9af6-0d3b-47ce-b5a0-5cd4983779f4",
+      "id": "478399024",
+      "fuelType": "Plug-in Bensin",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/478399024",
       "mileage": [
         "149 000",
         "149 000 km"
       ],
-      "priceFormatted": "149 900",
       "price": 149900,
-      "fuelType": "Plug-in Bensin",
-      "id": "478399024",
-      "finnUrl": "https://www.finn.no/mobility/item/478399024",
-      "image": "https://images.finncdn.no/dynamic/default/item/478399024/187b9af6-0d3b-47ce-b5a0-5cd4983779f4",
       "brand": "MINI",
-      "filterType": "hybrid",
-      "title": "MINI Countryman Cooper SE",
-      "year": 2018
+      "title": "MINI Countryman Cooper SE"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "57 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/476209040/ad127d6c-b3b8-42db-9a4a-53bea26a6741",
+      "id": "476209040",
+      "fuelType": "Diesel",
+      "year": 2015,
+      "finnUrl": "https://www.finn.no/mobility/item/476209040",
       "mileage": [
         "224 000",
         "224 000 km"
       ],
-      "priceFormatted": "57 000",
       "price": 57000,
-      "fuelType": "Diesel",
-      "id": "476209040",
-      "finnUrl": "https://www.finn.no/mobility/item/476209040",
-      "image": "https://images.finncdn.no/dynamic/default/item/476209040/ad127d6c-b3b8-42db-9a4a-53bea26a6741",
       "brand": "Skoda",
-      "filterType": "diesel",
-      "title": "Skoda Octavia",
-      "year": 2015
+      "title": "Skoda Octavia"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "145 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/476069596/9b0ecd09-e974-4e0f-b04d-8dd770fbd63a",
+      "id": "476069596",
+      "fuelType": "Diesel",
+      "year": 2017,
+      "finnUrl": "https://www.finn.no/mobility/item/476069596",
       "mileage": [
         "339 400",
         "339 400 km"
       ],
-      "priceFormatted": "145 000",
       "price": 145000,
-      "fuelType": "Diesel",
-      "id": "476069596",
-      "finnUrl": "https://www.finn.no/mobility/item/476069596",
-      "image": "https://images.finncdn.no/dynamic/default/item/476069596/9b0ecd09-e974-4e0f-b04d-8dd770fbd63a",
       "brand": "Mercedes-Benz",
-      "filterType": "diesel",
-      "title": "Mercedes-Benz E 220 d",
-      "year": 2017
+      "title": "Mercedes-Benz E 220 d"
     },
     {
+      "filterType": "bensin",
+      "priceFormatted": "153 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/474990159/dfde9656-0097-425b-8d14-ffabc4e0b7a2",
+      "id": "474990159",
+      "fuelType": "Bensin",
+      "year": 2017,
+      "finnUrl": "https://www.finn.no/mobility/item/474990159",
       "mileage": [
         "120 000",
         "120 000 km"
       ],
-      "priceFormatted": "153 000",
       "price": 153000,
-      "fuelType": "Bensin",
-      "id": "474990159",
-      "finnUrl": "https://www.finn.no/mobility/item/474990159",
-      "image": "https://images.finncdn.no/dynamic/default/item/474990159/dfde9656-0097-425b-8d14-ffabc4e0b7a2",
       "brand": "Peugeot",
-      "filterType": "bensin",
-      "title": "Peugeot 3008",
-      "year": 2017
+      "title": "Peugeot 3008"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "344 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/473520715/cbfc90d1-26f4-4d6b-916f-a8d88b6446be",
+      "id": "473520715",
+      "fuelType": "Diesel",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/473520715",
       "mileage": [
         "193 500",
         "193 500 km"
       ],
-      "priceFormatted": "344 900",
       "price": 344900,
-      "fuelType": "Diesel",
-      "id": "473520715",
-      "finnUrl": "https://www.finn.no/mobility/item/473520715",
-      "image": "https://images.finncdn.no/dynamic/default/item/473520715/cbfc90d1-26f4-4d6b-916f-a8d88b6446be",
       "brand": "Volvo",
-      "filterType": "diesel",
-      "title": "Volvo V90 Cross Country",
-      "year": 2018
+      "title": "Volvo V90 Cross Country"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "159 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/472795815/4a6c6d3d-263f-46f0-a064-731b116660e5",
+      "id": "472795815",
+      "fuelType": "Hybrid bensin",
+      "year": 2017,
+      "finnUrl": "https://www.finn.no/mobility/item/472795815",
       "mileage": [
         "171 900",
         "171 900 km"
       ],
-      "priceFormatted": "159 900",
       "price": 159900,
-      "fuelType": "Hybrid bensin",
-      "id": "472795815",
-      "finnUrl": "https://www.finn.no/mobility/item/472795815",
-      "image": "https://images.finncdn.no/dynamic/default/item/472795815/4a6c6d3d-263f-46f0-a064-731b116660e5",
       "brand": "Toyota",
-      "filterType": "hybrid",
-      "title": "Toyota Prius+",
-      "year": 2017
+      "title": "Toyota Prius+"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "219 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/472407090/c98b086f-5377-4dd7-9609-2e0d0cfd4ff7",
+      "id": "472407090",
+      "fuelType": "Diesel",
+      "year": 2019,
+      "finnUrl": "https://www.finn.no/mobility/item/472407090",
       "mileage": [
         "168 500",
         "168 500 km"
       ],
-      "priceFormatted": "219 900",
       "price": 219900,
-      "fuelType": "Diesel",
-      "id": "472407090",
-      "finnUrl": "https://www.finn.no/mobility/item/472407090",
-      "image": "https://images.finncdn.no/dynamic/default/item/472407090/c98b086f-5377-4dd7-9609-2e0d0cfd4ff7",
       "brand": "Ford",
-      "filterType": "diesel",
-      "title": "Ford S-MAX",
-      "year": 2019
+      "title": "Ford S-MAX"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "129 000",
+      "image": "https://images.finncdn.no/dynamic/default/item/467694673/bc35e996-ce1b-48d6-8d42-879af6c661be",
+      "id": "467694673",
+      "fuelType": "Hybrid bensin",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/467694673",
       "mileage": [
         "148 900",
         "148 900 km"
       ],
-      "priceFormatted": "129 000",
       "price": 129000,
-      "fuelType": "Hybrid bensin",
-      "id": "467694673",
-      "finnUrl": "https://www.finn.no/mobility/item/467694673",
-      "image": "https://images.finncdn.no/dynamic/default/item/467694673/bc35e996-ce1b-48d6-8d42-879af6c661be",
       "brand": "Kia",
-      "filterType": "hybrid",
-      "title": "Kia Niro",
-      "year": 2018
+      "title": "Kia Niro"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "109 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/467694516/60967e46-3be8-4112-bf8d-315dbaab32ef",
+      "id": "467694516",
+      "fuelType": "Diesel",
+      "year": 2016,
+      "finnUrl": "https://www.finn.no/mobility/item/467694516",
       "mileage": [
         "138 000",
         "138 000 km"
       ],
-      "priceFormatted": "109 900",
       "price": 109900,
-      "fuelType": "Diesel",
-      "id": "467694516",
-      "finnUrl": "https://www.finn.no/mobility/item/467694516",
-      "image": "https://images.finncdn.no/dynamic/default/item/467694516/60967e46-3be8-4112-bf8d-315dbaab32ef",
       "brand": "Volkswagen",
-      "filterType": "diesel",
-      "title": "Volkswagen Passat",
-      "year": 2016
+      "title": "Volkswagen Passat"
     },
     {
+      "filterType": "bensin",
+      "priceFormatted": "149 999",
+      "image": "https://images.finncdn.no/dynamic/default/item/467694249/e37fbe89-c5a9-46e7-b3c2-6693325b54cc",
+      "id": "467694249",
+      "fuelType": "Bensin",
+      "year": 2015,
+      "finnUrl": "https://www.finn.no/mobility/item/467694249",
       "mileage": [
         "150 300",
         "150 300 km"
       ],
-      "priceFormatted": "149 999",
       "price": 149999,
-      "fuelType": "Bensin",
-      "id": "467694249",
-      "finnUrl": "https://www.finn.no/mobility/item/467694249",
-      "image": "https://images.finncdn.no/dynamic/default/item/467694249/e37fbe89-c5a9-46e7-b3c2-6693325b54cc",
       "brand": "Mercedes-Benz",
-      "filterType": "bensin",
-      "title": "Mercedes-Benz GLA 200",
-      "year": 2015
+      "title": "Mercedes-Benz GLA 200"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "49 900",
+      "image": "https://images.finncdn.no/dynamic/default/item/465723606/6b33e179-2c1e-452a-beaa-982845a89f01",
+      "id": "465723606",
+      "fuelType": "Diesel",
+      "year": 2009,
+      "finnUrl": "https://www.finn.no/mobility/item/465723606",
       "mileage": [
         "297 500",
         "297 500 km"
       ],
-      "priceFormatted": "49 900",
       "price": 49900,
-      "fuelType": "Diesel",
-      "id": "465723606",
-      "finnUrl": "https://www.finn.no/mobility/item/465723606",
-      "image": "https://images.finncdn.no/dynamic/default/item/465723606/6b33e179-2c1e-452a-beaa-982845a89f01",
       "brand": "Toyota",
-      "filterType": "diesel",
-      "title": "Toyota Avensis",
-      "year": 2009
+      "title": "Toyota Avensis"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "773 000",
+      "image": "https://images.finncdn.no/dynamic/default/2024/10/vertical-3/19/9/376/363/699_725a5275-e540-44ab-a9d1-732d19d06f69.jpg",
+      "id": "376363699",
+      "fuelType": "Elektrisk",
+      "year": 2020,
+      "finnUrl": "https://www.finn.no/mobility/item/376363699",
       "mileage": [
         "59 000",
         "59 000 km"
       ],
-      "priceFormatted": "773 000",
       "price": 773000,
-      "fuelType": "Elektrisk",
-      "id": "376363699",
-      "finnUrl": "https://www.finn.no/mobility/item/376363699",
-      "image": "https://images.finncdn.no/dynamic/default/2024/10/vertical-3/19/9/376/363/699_725a5275-e540-44ab-a9d1-732d19d06f69.jpg",
       "brand": "Porsche",
-      "filterType": "el",
-      "title": "Porsche Taycan",
-      "year": 2020
+      "title": "Porsche Taycan"
     },
     {
+      "filterType": "hybrid",
+      "priceFormatted": "149 000",
+      "image": "https://images.finncdn.no/dynamic/default/2025/9/vertical-3/15/0/370/708/550_f33e1f08-6569-4d03-8930-9c5ce13e163c.jpg",
+      "id": "370708550",
+      "fuelType": "Hybrid bensin",
+      "year": 2018,
+      "finnUrl": "https://www.finn.no/mobility/item/370708550",
       "mileage": [
         "148 900",
         "148 900 km"
       ],
-      "priceFormatted": "149 000",
       "price": 149000,
-      "fuelType": "Hybrid bensin",
-      "id": "370708550",
-      "finnUrl": "https://www.finn.no/mobility/item/370708550",
-      "image": "https://images.finncdn.no/dynamic/default/2025/9/vertical-3/15/0/370/708/550_f33e1f08-6569-4d03-8930-9c5ce13e163c.jpg",
       "brand": "Kia",
-      "filterType": "hybrid",
-      "title": "Kia Niro",
-      "year": 2018
+      "title": "Kia Niro"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "154 900",
+      "image": "https://images.finncdn.no/dynamic/default/2024/8/vertical-3/28/3/368/057/963_b94b9a9b-9708-43dc-bbad-b8ec08bb665f.jpg",
+      "id": "368057963",
+      "fuelType": "Diesel",
+      "year": 2016,
+      "finnUrl": "https://www.finn.no/mobility/item/368057963",
       "mileage": [
         "138 000",
         "138 000 km"
       ],
-      "priceFormatted": "154 900",
       "price": 154900,
-      "fuelType": "Diesel",
-      "id": "368057963",
-      "finnUrl": "https://www.finn.no/mobility/item/368057963",
-      "image": "https://images.finncdn.no/dynamic/default/2024/8/vertical-3/28/3/368/057/963_b94b9a9b-9708-43dc-bbad-b8ec08bb665f.jpg",
       "brand": "Volkswagen",
-      "filterType": "diesel",
-      "title": "Volkswagen Passat",
-      "year": 2016
+      "title": "Volkswagen Passat"
     },
     {
+      "filterType": "diesel",
+      "priceFormatted": "99 000",
+      "image": "https://images.finncdn.no/dynamic/default/2024/6/vertical-3/04/0/355/739/830_85624e77-9a65-4b48-ba46-2783506665de.jpg",
+      "id": "355739830",
+      "fuelType": "Diesel",
+      "year": 2012,
+      "finnUrl": "https://www.finn.no/mobility/item/355739830",
       "mileage": [
         "195 000",
         "195 000 km"
       ],
-      "priceFormatted": "99 000",
       "price": 99000,
-      "fuelType": "Diesel",
-      "id": "355739830",
-      "finnUrl": "https://www.finn.no/mobility/item/355739830",
-      "image": "https://images.finncdn.no/dynamic/default/2024/6/vertical-3/04/0/355/739/830_85624e77-9a65-4b48-ba46-2783506665de.jpg",
       "brand": "Volkswagen",
-      "filterType": "diesel",
-      "title": "Volkswagen Tiguan",
-      "year": 2012
+      "title": "Volkswagen Tiguan"
     },
     {
+      "filterType": "bensin",
+      "priceFormatted": "149 000",
+      "image": "https://images.finncdn.no/dynamic/default/2024/6/vertical-3/25/4/351/322/604_583d8174-7bc5-4548-988d-ec3b7c6e0bdc.jpg",
+      "id": "351322604",
+      "fuelType": "Bensin",
+      "year": 2014,
+      "finnUrl": "https://www.finn.no/mobility/item/351322604",
       "mileage": [
         "112 000",
         "112 000 km"
       ],
-      "priceFormatted": "149 000",
       "price": 149000,
-      "fuelType": "Bensin",
-      "id": "351322604",
-      "finnUrl": "https://www.finn.no/mobility/item/351322604",
-      "image": "https://images.finncdn.no/dynamic/default/2024/6/vertical-3/25/4/351/322/604_583d8174-7bc5-4548-988d-ec3b7c6e0bdc.jpg",
       "brand": "BMW",
-      "filterType": "bensin",
-      "title": "BMW 316i",
-      "year": 2014
+      "title": "BMW 316i"
     },
     {
+      "filterType": "el",
+      "priceFormatted": "154 900",
+      "image": "https://images.finncdn.no/dynamic/default/2022/10/vertical-3/13/3/253/235/943_657483874.jpg",
+      "id": "276870149",
+      "fuelType": "Elektrisk",
+      "year": 2017,
+      "finnUrl": "https://www.finn.no/mobility/item/276870149",
       "mileage": [
         "65 500",
         "65 500 km"
       ],
-      "priceFormatted": "154 900",
       "price": 154900,
-      "fuelType": "Elektrisk",
-      "id": "276870149",
-      "finnUrl": "https://www.finn.no/mobility/item/276870149",
-      "image": "https://images.finncdn.no/dynamic/default/2022/10/vertical-3/13/3/253/235/943_657483874.jpg",
       "brand": "BMW",
-      "filterType": "el",
-      "title": "BMW i3",
-      "year": 2017
+      "title": "BMW i3"
     }
-  ]
+  ],
+  "stats": {
+    "petrol": 4,
+    "hybrid": 6,
+    "total": 35,
+    "diesel": 15,
+    "electric": 10
+  }
 }
